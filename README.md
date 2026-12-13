@@ -1,7 +1,21 @@
-🚗 Excited to unveil my latest project - the Car Price Predictor powered by Machine Learning and Linear Regression! 📈🔍 This innovative tool takes the guesswork out of car pricing by accurately forecasting prices based on key features. 🛠️💡
+# Car Price Predictor
 
-In today's data-driven world, predicting car prices is a game-changer for both buyers and sellers. 🚀 Leveraging the potential of Machine Learning, my model considers factors like brand, model, mileage, and year to provide insightful pricing estimates. 📊📅
+Estimates the price of a used car from its name, company, year, distance driven and fuel type.
 
-Why Linear Regression, you ask? This technique is the cornerstone of the project, enabling the model to establish meaningful relationships between variables. 💬💰 Whether you're a car enthusiast making an informed purchase or a seller setting competitive prices, this tool is your go-to resource.
+## How it works
 
-Stay tuned as I fine-tune the model and explore advanced approaches. 🧐🔬 If you're intrigued by the fusion of Machine Learning and the automotive industry, let's connect! 🌐🤝 Together, we can steer towards innovation.
+- Data: `Data/car.csv`, cleaned to `Data/car_cleaned.csv` (842 cars)
+- One-hot encoding and linear regression in a scikit-learn pipeline
+- Flask web app in `WebSite/`
+
+## Result
+
+R² of 0.73 on a held-out 20% split. The score varies a lot with how the data is split.
+
+## Run it
+
+```bash
+pip install flask flask-cors pandas scikit-learn
+cd WebSite
+python main.py
+```
